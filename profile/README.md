@@ -10,7 +10,7 @@ The project is designed to work locally, without collecting documents, email con
 
 ## How It Works
 
-OfficeFileGuard uses a simple concept: an Office document can be marked as **reserved**.
+OfficeFileGuard uses a simple concept: an Office document can be marked as **reserved** (see [demo](https://www.officefileguard.com/#how-it-works)).
 
 When a reserved document is attached to an outgoing Outlook message, OfficeFileGuard checks whether the message includes recipients outside the sender's organization.
 
